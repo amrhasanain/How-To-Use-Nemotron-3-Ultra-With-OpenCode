@@ -21,7 +21,20 @@ A cross-platform walkthrough for installing OpenCode, connecting NVIDIA Build, a
 - [7. Optional: install and run the CLI](#7-optional-install-and-run-the-cli)
 - [Troubleshooting](#troubleshooting)
 
-## 1. Install OpenCode Desktop
+## 1. Install OpenCode
+**You can install OpenCode Desktop or OpenCode Terminal**
+### OpenCode Terminal:
+with npm:
+```powershell
+npm install -g @opencode/cli
+```
+
+with curl on Linux or macOS:
+```sh
+curl -fsSL https://opencode.ai/v2/install | bash
+```
+
+### OpenCode Desktop
 
 Download the installer for your operating system from the [official OpenCode Desktop page](https://opencode.ai/desktop):
 
